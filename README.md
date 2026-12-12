@@ -4,8 +4,11 @@
 
 **Thuận Thao Tác - Nghịch Rườm Rà**
 
-[![Download](https://img.shields.io/github/v/release/lapho111/MediaToolApp?label=Releases&style=for-the-badge&color=2ea44f)](https://github.com/lapho111/MediaToolApp/releases/latest)
-[![Platform](https://img.shields.io/badge/Windows-10%2F11-0078D6?style=for-the-badge&logo=windows)](https://github.com/lapho111/MediaToolApp/releases/latest)
+<br>
+
+[![Download Latest](https://img.shields.io/github/v/release/lapho111/MediaToolApp?label=Download&style=for-the-badge&color=2ea44f&logo=github&logoColor=white)](https://github.com/lapho111/MediaToolApp/releases/latest)
+&nbsp;
+[![Platform](https://img.shields.io/badge/Windows-10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/lapho111/MediaToolApp/releases/latest)
 
 </div>
 
@@ -44,7 +47,10 @@ Lấy cảm hứng từ tinh thần Thuận Theo Tự Nhiên của Đạo Gia, d
 
 ### 🧭 Bắt đầu sử dụng
 
-1. Bấm **[📥 Tải MediaToolApp bản mới nhất (Portable)](https://github.com/lapho111/MediaToolApp/releases/latest)** *(chọn tệp `MediaTool...rar` trong mục Assets)*.
+1. Bấm vào nút tải phiên bản mới nhất bên dưới *(chọn tệp `MediaTool...rar` trong mục Assets)*:
+
+   [![Download Latest](https://img.shields.io/github/v/release/lapho111/MediaToolApp?label=Download&style=for-the-badge&color=2ea44f&logo=github&logoColor=white)](https://github.com/lapho111/MediaToolApp/releases/latest)
+
 2. Giải nén, giữ file `.exe` và thư mục `bin` (gồm cả `exiftool_files`) trong cùng một thư mục.
 3. Khởi chạy ứng dụng và bắt đầu sử dụng *(hiện hỗ trợ Tiếng Việt — Tiếng Anh & Tiếng Trung dự kiến bổ sung từ V2.0)*.
 
