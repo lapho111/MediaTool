@@ -1,0 +1,28 @@
+THIRD-PARTY NOTICES — MediaTool
+
+MediaTool (an executable packaged from Python source code) is closed-source
+software distributed free of charge as a portable Windows application. Invoking
+external command-line tools does not alter MediaTool's own license.
+
+The release archive (.rar) distributes third-party binaries placed separately inside
+the `bin/` directory. These components belong to their respective authors and are
+governed by their own open-source licenses:
+
+1. yt-dlp
+   - License: The Unlicense
+   - Source repository: https://github.com/yt-dlp/yt-dlp
+
+2. FFmpeg
+   - License: LGPL v2.1+ or GPL v2+/v3+ (depending on the build included in `bin/`)
+   - Website & source: https://ffmpeg.org/
+   - Note: Keep any LICENSE/COPYING file shipped with the FFmpeg build intact. If the
+     build enables GPL components (such as libx264 or libx265), that FFmpeg binary is
+     governed by the GPL.
+
+3. ExifTool (including the `exiftool_files` directory)
+   - Author: Phil Harvey
+   - License: Artistic License / GNU GPL (dual-licensed, like Perl)
+   - Website & source: https://exiftool.org/
+
+Users are solely responsible for complying with copyright and terms of use for any
+media downloaded or processed with MediaTool.
