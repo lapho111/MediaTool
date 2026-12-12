@@ -99,7 +99,7 @@ MediaTool không tự làm tất cả. Phía sau giao diện này là những d�
 
 ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
 
-<sub>Nếu thấy dự án hữu ích, đừng ngại để lại một ⭐ **Star** nhé!</sub>
+<sub>Nếu thấy dự án có chút hữu ích, đạo hữu có thể để lại một ⭐ Star. Một ngôi sao chẳng làm thay đổi càn khôn, nhưng đủ khiến người viết có thêm chút vui vẻ để tiếp tục.</sub>
 
 <br>
 
