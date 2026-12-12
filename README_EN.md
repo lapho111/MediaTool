@@ -105,6 +105,6 @@ MediaTool does not build everything from scratch. Behind this interface are open
 
 <br>
 
-*Made with simplicity. Edited by Lạp Hộ.*
+*Made with simplicity. Built by Lạp Hộ.*
 
 </div>
