@@ -4,7 +4,7 @@
 
 **Thuận Thao Tác - Nghịch Rườm Rà**
 
-[![Download](https://img.shields.io/badge/Releases-V1.1%20Portable-2ea44f?style=for-the-badge)](../../releases/latest)
+[![Download](https://img.shields.io/badge/Releases-V1.0%20Portable-2ea44f?style=for-the-badge)](../../releases/latest)
 [![Platform](https://img.shields.io/badge/Windows-10%2F11-0078D6?style=for-the-badge&logo=windows)](../../releases/latest)
 
 </div>
