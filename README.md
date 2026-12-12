@@ -44,7 +44,7 @@ Lấy cảm hứng từ tinh thần Thuận Theo Tự Nhiên của Đạo Gia, d
 
 ### 🧭 Bắt đầu sử dụng
 
-1. Truy cập **[Releases](https://github.com/lapho111/MediaToolApp/releases/latest)** và tải phiên bản Portable mới nhất.
+1. Bấm **[📥 Tải MediaToolApp bản mới nhất (Portable)](https://github.com/lapho111/MediaToolApp/releases/latest)** *(chọn tệp `MediaTool...rar` trong mục Assets)*.
 2. Giải nén, giữ file `.exe` và thư mục `bin` (gồm cả `exiftool_files`) trong cùng một thư mục.
 3. Khởi chạy ứng dụng và bắt đầu sử dụng *(hiện hỗ trợ Tiếng Việt — Tiếng Anh & Tiếng Trung dự kiến bổ sung từ V2.0)*.
 
