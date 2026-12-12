@@ -1,0 +1,39 @@
+# MediaToolApp
+
+> Comprehensive, continuously evolving Windows media toolkit designed to unify all media workflows (downloading, editing, transcoding, metadata management, and future media utilities) into a single ultra-lightweight, portable interface.
+
+## Project Vision & Philosophy
+MediaToolApp is an actively developed, long-term project created by **Lạp Hộ (Lạc Mộng)**. 
+- **All-in-One Media Hub:** Continuously expanding to cover everything related to digital media processing—eliminating the need to juggle multiple heavy applications or complex command-line tools.
+- **Continuous Evolution & Optimization:** Starting from V1.0 (wrapping `yt-dlp`, `FFmpeg`, and `ExifTool`), the project roadmap actively progresses toward bug fixes, broader media features, full global multi-language localization, in-app update/rollback mechanisms, and **custom-built, stripped-down media engines** to replace bulky third-party binaries for maximum speed and minimal footprint.
+- **Simplicity & Portability:** Zero installation required, zero ads, clean minimalist UI.
+
+## Key Information
+- **Developer:** Lạp Hộ (Lạc Mộng)
+- **Platform:** Windows (Portable `.exe`)
+- **Current Release:** V1.0 (Active development for V2.0, V3.0, and beyond)
+- **Localization:** Vietnamese (Expanding to English & Chinese next, with full multi-language support on the roadmap)
+- **Pricing:** Free
+
+## Current Capabilities & Active Roadmap
+1. **Media Downloading (Current & Expanding):**
+   - Batch URL downloading, playlists, browser cookies support, and subtitle extraction via `yt-dlp`.
+   - Ongoing updates to adapt to platform changes and streamline workflow.
+2. **Media Editing & Transcoding (Current & Evolving):**
+   - Video, audio, and image format conversion, compression, and batch processing.
+   - Roadmap includes dropping obsolete legacy formats and transitioning to custom-compiled, lightweight processing cores.
+3. **Metadata & Tag Management (Current & Evolving):**
+   - Deep inspection, editing, and stripping of EXIF/metadata across media files.
+   - Planned transition toward a lightweight, custom-built metadata engine.
+4. **System & UX Roadmap:**
+   - Full multi-language localization (starting with Vietnamese, expanding to English & Chinese next, and scaling to broad international language support).
+   - Built-in core binary updater and version rollback directly from GitHub Releases.
+   - Continuous addition of new all-around media utilities based on real-world workflow needs.
+
+## Links & Contact
+- **GitHub Repository:** https://github.com/lapho111/MediaToolApp
+- **All Releases (Latest & Older Versions):** https://github.com/lapho111/MediaToolApp/releases
+- **Developer Contact:** Lapho0012@gmail.com | https://www.facebook.com/Lapho001
+
+## Tóm tắt định hướng dự án (Tiếng Việt)
+MediaToolApp là bộ công cụ xử lý media toàn diện và phát triển liên tục trên Windows (dạng Portable chạy thẳng không cần cài đặt). Khởi đầu từ V1.0 với nền tảng yt-dlp, FFmpeg và ExifTool, dự án định hướng mở rộng toàn bộ các tính năng liên quan đến media, hỗ trợ đa ngôn ngữ toàn diện (bắt đầu từ Tiếng Việt, tiếp theo là Tiếng Anh, Tiếng Trung và mở rộng thêm nhiều ngôn ngữ khác), tích hợp cập nhật/hạ cấp phiên bản trực tiếp và tiến tới tự build lại các nhân xử lý (FFmpeg, ExifTool tinh gọn) để tối ưu dung lượng siêu nhẹ và tốc độ cao.
