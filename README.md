@@ -4,8 +4,8 @@
 
 **Thuận Thao Tác - Nghịch Rườm Rà**
 
-[![Download](https://img.shields.io/badge/Releases-V1.0%20Portable-2ea44f?style=for-the-badge)](../../releases/latest)
-[![Platform](https://img.shields.io/badge/Windows-10%2F11-0078D6?style=for-the-badge&logo=windows)](../../releases/latest)
+[![Download](https://img.shields.io/github/v/release/lapho111/MediaToolApp?label=Releases&style=for-the-badge&color=2ea44f)](https://github.com/lapho111/MediaToolApp/releases/latest)
+[![Platform](https://img.shields.io/badge/Windows-10%2F11-0078D6?style=for-the-badge&logo=windows)](https://github.com/lapho111/MediaToolApp/releases/latest)
 
 </div>
 
@@ -44,15 +44,15 @@ Lấy cảm hứng từ tinh thần Thuận Theo Tự Nhiên của Đạo Gia, d
 
 ### 🧭 Bắt đầu sử dụng
 
-1. Truy cập **[Releases](../../releases/latest)** và tải phiên bản Portable mới nhất.
+1. Truy cập **[Releases](https://github.com/lapho111/MediaToolApp/releases/latest)** và tải phiên bản Portable mới nhất.
 2. Giải nén, giữ file `.exe` và thư mục `bin` (gồm cả `exiftool_files`) trong cùng một thư mục.
-3. Khởi chạy ứng dụng và bắt đầu sử dụng *(hiện hỗ trợ Tiếng Việt — Tiếng Anh dự kiến bổ sung từ V2.0)*.
+3. Khởi chạy ứng dụng và bắt đầu sử dụng *(hiện hỗ trợ Tiếng Việt — Tiếng Anh & Tiếng Trung dự kiến bổ sung từ V2.0)*.
 
 ---
 
 ### ⚠️ Lưu ý
 
-- Lần đầu mở, Windows có thể cảnh báo vì app chưa được ký số (không phải virus). Chọn **More info → Run anyway** để tiếp tục..
+- Lần đầu mở, Windows có thể cảnh báo vì app chưa được ký số (không phải virus). Chọn **More info → Run anyway** để tiếp tục.
 - Đừng chỉ copy riêng file `.exe` sang nơi khác, thiếu thư mục `bin` thì ứng dụng không tìm thấy công cụ để chạy.
 - Nếu tải video bị lỗi do website đổi giao diện, hãy vào **Cài đặt → Chuyên sâu** để cập nhật yt-dlp trước tiên.
 - Người dùng tự chịu trách nhiệm về bản quyền và nguồn gốc file tải về hoặc xử lý.
