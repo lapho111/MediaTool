@@ -1,39 +1,55 @@
-# MediaToolApp
+# MediaTool (MediaToolApp)
 
-> Comprehensive, continuously evolving Windows media toolkit designed to unify all media workflows (downloading, editing, transcoding, metadata management, and future media utilities) into a single ultra-lightweight, portable interface.
+> All-in-one, continuously evolving portable Windows 10/11 desktop GUI toolkit designed to unify every aspect of digital media workflows—starting with `yt-dlp`, `FFmpeg`, and `ExifTool`, and actively expanding into a comprehensive media hub.
 
-## Project Vision & Philosophy
-MediaToolApp is an actively developed, long-term project created by **Lạp Hộ (Lạc Mộng)**. 
-- **All-in-One Media Hub:** Continuously expanding to cover everything related to digital media processing—eliminating the need to juggle multiple heavy applications or complex command-line tools.
-- **Continuous Evolution & Optimization:** Starting from V1.0 (wrapping `yt-dlp`, `FFmpeg`, and `ExifTool`), the project roadmap actively progresses toward bug fixes, broader media features, full global multi-language localization, in-app update/rollback mechanisms, and **custom-built, stripped-down media engines** to replace bulky third-party binaries for maximum speed and minimal footprint.
-- **Simplicity & Portability:** Zero installation required, zero ads, clean minimalist UI.
+## Overview
+MediaTool (repository: `MediaToolApp`) is an actively developed Windows utility created by **Lạp Hộ (Lạc Mộng)** using Python and PySide6. Built around a minimalist, zero-installation portable architecture, it removes command-line barriers and eliminates the need to juggle dozens of separate media programs.
 
-## Key Information
 - **Developer:** Lạp Hộ (Lạc Mộng)
-- **Platform:** Windows (Portable `.exe`)
-- **Current Release:** V1.0 (Active development for V2.0, V3.0, and beyond)
-- **Localization:** Vietnamese (Expanding to English & Chinese next, with full multi-language support on the roadmap)
-- **Pricing:** Free
+- **Platform:** Windows 10 / Windows 11 (x64, Portable `.exe` + `bin/` architecture)
+- **Supported Languages:** Vietnamese (`Tiếng Việt`), English, Simplified Chinese (`简体中文`) — with ongoing localization planned for additional global languages.
+- **Distribution & License:** Freeware, Portable archive (Proprietary / All Rights Reserved for compiled binaries; third-party CLI engines governed by their respective open-source licenses)
 
-## Current Capabilities & Active Roadmap
-1. **Media Downloading (Current & Expanding):**
-   - Batch URL downloading, playlists, browser cookies support, and subtitle extraction via `yt-dlp`.
-   - Ongoing updates to adapt to platform changes and streamline workflow.
-2. **Media Editing & Transcoding (Current & Evolving):**
-   - Video, audio, and image format conversion, compression, and batch processing.
-   - Roadmap includes dropping obsolete legacy formats and transitioning to custom-compiled, lightweight processing cores.
-3. **Metadata & Tag Management (Current & Evolving):**
-   - Deep inspection, editing, and stripping of EXIF/metadata across media files.
-   - Planned transition toward a lightweight, custom-built metadata engine.
-4. **System & UX Roadmap:**
-   - Full multi-language localization (starting with Vietnamese, expanding to English & Chinese next, and scaling to broad international language support).
-   - Built-in core binary updater and version rollback directly from GitHub Releases.
-   - Continuous addition of new all-around media utilities based on real-world workflow needs.
+## Core Capabilities (Current)
+1. **Download Media (`yt-dlp`):**
+   - Single-link or batch queue downloading with pause, resume, and clean cancellation (auto-wiping temporary `.part`/`.ytdl` files).
+   - Supports playlists, browser cookies, subtitle extraction, and built-in `yt-dlp` binary updates/rollbacks.
+2. **Edit Media (`FFmpeg`):**
+   - Single-file or batch format conversion, compression, and transcoding across video, audio, and image files without manual CLI syntax.
+3. **Metadata Management (`ExifTool`):**
+   - Dedicated viewer and editor to inspect, modify, and strip embedded tags (Title, Artist, Album, Lyrics, Notes, EXIF/XMP fields).
+4. **Portable & Minimalist System:**
+   - Zero installation, no ads, no registry clutter. Runs directly when keeping the main executable alongside the `bin/` directory (`yt-dlp.exe`, `ffmpeg.exe`, `exiftool.exe`, `exiftool_files/`).
+
+## Continuous Expansion & Active Roadmap
+MediaTool is not limited to its initial three engines; it is built as an extensible hub covering all digital media needs:
+- **Broader Media Toolset Integration:** Actively evaluating and integrating specialized utilities to handle every media scenario, including:
+  - `gallery-dl` (bulk image galleries, albums, and social media scraping)
+  - `aria2c` (high-speed multi-connection downloading)
+  - `N_m3u8DL-RE` (HLS/DASH stream downloading and decryption)
+  - `libvips` (ultra-fast, low-RAM batch image processing)
+  - `MP4Box` & container tools (muxing, demuxing, and stream packaging)
+  - `SoX` (lightweight audio processing and effects)
+  - `MediaInfo` (deep technical media stream inspection)
+- **New In-App Workflows & Localization:**
+  - Dedicated visual media trimming/cutting features and continuous UI/UX refinements.
+  - Broadening localization beyond Vietnamese, English, and Simplified Chinese to support more international languages.
+- **Custom Stripped-Down Core Engines:**
+  - Compiling custom, minimal builds of `FFmpeg` and `ExifTool` to drastically reduce binary size and maximize execution speed.
+
+## Documentation & Repository Files
+- [Vietnamese Documentation (Default)](https://github.com/lapho111/MediaToolApp/blob/main/README.md): Main project overview, setup guide, and usage notes in Vietnamese.
+- [English Documentation](https://github.com/lapho111/MediaToolApp/blob/main/README_EN.md): Complete project documentation in English.
+- [Simplified Chinese Documentation](https://github.com/lapho111/MediaToolApp/blob/main/README_ZH.md): Complete project documentation in Simplified Chinese.
+- [Changelog](https://github.com/lapho111/MediaToolApp/blob/main/CHANGELOG.md): Version history, bug fixes, and feature updates.
+- [Third-Party Notices](https://github.com/lapho111/MediaToolApp/blob/main/THIRD-PARTY-NOTICES.md): Attribution and open-source licenses for bundled engines.
+- [License](https://github.com/lapho111/MediaToolApp/blob/main/LICENSE): Terms of use and copyright notice.
 
 ## Links & Contact
 - **GitHub Repository:** https://github.com/lapho111/MediaToolApp
-- **All Releases (Latest & Older Versions):** https://github.com/lapho111/MediaToolApp/releases
-- **Developer Contact:** Lapho0012@gmail.com | https://www.facebook.com/Lapho001
+- **Latest Release:** https://github.com/lapho111/MediaToolApp/releases/latest
+- **All Releases:** https://github.com/lapho111/MediaToolApp/releases
+- **Contact:** Lapho0012@gmail.com | https://www.facebook.com/Lapho001
 
 ## Tóm tắt định hướng dự án (Tiếng Việt)
-MediaToolApp là bộ công cụ xử lý media toàn diện và phát triển liên tục trên Windows (dạng Portable chạy thẳng không cần cài đặt). Khởi đầu từ V1.0 với nền tảng yt-dlp, FFmpeg và ExifTool, dự án định hướng mở rộng toàn bộ các tính năng liên quan đến media, hỗ trợ đa ngôn ngữ toàn diện (bắt đầu từ Tiếng Việt, tiếp theo là Tiếng Anh, Tiếng Trung và mở rộng thêm nhiều ngôn ngữ khác), tích hợp cập nhật/hạ cấp phiên bản trực tiếp và tiến tới tự build lại các nhân xử lý (FFmpeg, ExifTool tinh gọn) để tối ưu dung lượng siêu nhẹ và tốc độ cao.
+MediaTool (`MediaToolApp`) là bộ công cụ xử lý media toàn diện dạng Portable trên Windows 10/11, khởi đầu với giao diện trực quan cho `yt-dlp`, `FFmpeg`, `ExifTool` và định hướng mở rộng thành một hệ sinh thái hợp nhất mọi tác vụ media (tích hợp thêm `gallery-dl`, `aria2c`, `N_m3u8DL-RE`, `libvips`, `MP4Box`, `SoX`, `MediaInfo`, tính năng cắt ghép media, mở rộng đa ngôn ngữ toàn cầu và tự build lại các nhân xử lý tinh gọn để tối ưu dung lượng lẫn tốc độ).
