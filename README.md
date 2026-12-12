@@ -1,6 +1,6 @@
 <div align="center">
 
-# ☯️ MediaToolApp
+# ☯️ MediaTool
 
 **Thuận Thao Tác - Nghịch Rườm Rà**
 
@@ -22,54 +22,73 @@
 
 ### 🍃 Bớt rườm rà, thêm thời gian cho việc đáng làm.
 
-Có một chuyện khá buồn cười khi làm media: Muốn hoàn thành một công việc đôi khi phải mở đến năm ba ứng dụng. Tải video một nơi, xử lý âm thanh một nẻo, chỉnh sửa thông tin file lại phải lôi terminal ra gõ lệnh.
+Vật có chỗ dùng, việc có cách làm. Ấy vậy mà đôi khi, chỉ để hoàn thành một việc nhỏ, ta lại phải đi qua không ít công đoạn.
 
-Công cụ thì không thiếu, chỉ thiếu một nơi để gom chúng lại. Vậy là **MediaToolApp** ra đời.
+Muốn tải một video thì mở công cụ này, muốn chuyển đổi định dạng lại tìm đến công cụ khác. Đến khi cần xem vài dòng Metadata, lại phải gọi Terminal ra, gõ thêm dăm ba câu lệnh. Việc vốn chẳng khó, chỉ là đường đi hơi nhiều ngả.
 
-Lấy cảm hứng từ tinh thần Thuận Theo Tự Nhiên của Đạo Gia, dự án hướng đến sự tối giản trong cách vận hành: Không phô trương tính năng, không chạy theo số lượng, chỉ tập trung đưa những công cụ cần thiết về cùng một không gian làm việc liền mạch:
+Nghĩ vậy, MediaTool ra đời.
 
-- **Gọn gàng** — Tất cả nằm gọn trong một giao diện duy nhất.
+Một nơi để những công cụ thường dùng cùng chung một mái nhà. Tải xuống, xử lý media, xem và chỉnh sửa Metadata — mỗi việc có công cụ riêng, nhưng không còn phải chạy đi chạy lại giữa nhiều ứng dụng.
+
+Không cầu kỳ thêm thắt, không cố ôm đồm những thứ ngoài khả năng. Cái gì cần thì giữ, cái gì thừa thì bỏ. Giao diện gọn một chút, thao tác nhẹ đi một chút, thế là đủ.
+
+- **Gọn gàng** — Nhiều công cụ, một giao diện. Đông mà không loạn.
 - **Tối giản** — Không quảng cáo, không thiết lập rườm rà.
-- **Tiện dụng** — Không cần nhớ cú pháp hay gõ dòng lệnh phức tạp.
-- **Portable** — Giải nén là dùng, không cần cài đặt.
+- **Tiện dụng** — Không cần thuộc lòng cú pháp hay tự mình gõ lệnh.
+- **Portable** — Giải nén là dùng, chẳng cần nghi thức cài đặt.
 
 > *Không cố gắng trở thành tất cả mọi thứ. Chỉ cần làm tốt những gì nó được tạo ra để làm.*
 
 ---
 
-### 🧰 Có gì bên trong
+### 🧰 Công cụ & những điều còn tiếp diễn
 
-- **Download media** — Tải video/audio từ link (yt-dlp), hỗ trợ nhiều link cùng lúc, playlist, cookies và phụ đề.
-- **Edit media** — Chuyển đổi, nén video / audio / ảnh (FFmpeg), chỉnh riêng từng file hoặc cả nhóm.
-- **ExifTool** — Xem, sửa, xóa metadata của ảnh, video, audio.
+Mỗi công cụ có một sở trường, mỗi việc có một cách giải quyết. Hiện tại, MediaToolApp đang sử dụng:
+
+- **Download Media** (yt-dlp): Một link cũng tải, trăm link cũng cân. Muốn dừng thì dừng, muốn tiếp thì tiếp, đã hủy thì dọn sạch, không lưu luyến tàn dư. Chủ nhân muốn đi hay ở, công cụ đều không ý kiến. =))))
+- **Edit Media** (FFmpeg): Việc nhiều thì làm nhiều, việc ít thì làm ít, không nhất thiết phải tự hành mình từng file một.
+- **ExifTool:** Những gì nằm sau lớp vỏ tệp, cứ để ExifTool từ từ khai quật. Có những thứ mắt thường không thấy, nhưng không có nghĩa là chúng không tồn tại. :))))
+
+Đường còn dài, công cụ cũng chẳng dừng lại ở đó. Trong những phiên bản tiếp theo, dự án dự kiến mở rộng thêm nhiều tiện ích khác, chẳng hạn:
+
+`gallery-dl` · `aria2c` · `N_m3u8DL-RE` · `libvips` · `MP4Box` · `SoX` · `MediaInfo` ...
+
+Mỗi thứ thêm vào đều có việc để làm, không nhất thiết đông đủ mới gọi là hay. Cứ gặp thứ hữu ích thì giữ lại, thấy điều gì chưa cần thì thong thả tính sau.
+
+*Đường còn mở, việc còn dài. Cứ đi rồi sẽ đến.*
 
 ---
 
 ### 🧭 Bắt đầu sử dụng
 
-1. Bấm vào nút tải phiên bản mới nhất bên dưới *(chọn tệp `MediaTool...rar` trong mục Assets)*:
+1. Bấm vào nút tải phiên bản mới nhất bên dưới:
 
    [![Download Latest](https://img.shields.io/github/v/release/lapho111/MediaToolApp?label=Download&style=for-the-badge&color=2ea44f&logo=github&logoColor=white)](https://github.com/lapho111/MediaToolApp/releases/latest)
 
 2. Giải nén, giữ file `.exe` và thư mục `bin` (gồm cả `exiftool_files`) trong cùng một thư mục.
-3. Khởi chạy ứng dụng và bắt đầu sử dụng *(hiện hỗ trợ Tiếng Việt — Tiếng Anh & Tiếng Trung dự kiến bổ sung từ V2.0)*.
+3. Khởi chạy ứng dụng, vậy là xong..
 
 ---
 
-### ⚠️ Lưu ý
+### ⚠️ Đôi điều cần lưu ý
 
-- Lần đầu mở, Windows có thể cảnh báo vì app chưa được ký số (không phải virus). Chọn **More info → Run anyway** để tiếp tục.
-- Đừng chỉ copy riêng file `.exe` sang nơi khác, thiếu thư mục `bin` thì ứng dụng không tìm thấy công cụ để chạy.
-- Nếu tải video bị lỗi do website đổi giao diện, hãy vào **Cài đặt → Chuyên sâu** để cập nhật yt-dlp trước tiên.
-- Người dùng tự chịu trách nhiệm về bản quyền và nguồn gốc file tải về hoặc xử lý.
+- **Windows SmartScreen**: Lần đầu khởi chạy, Windows có thể cảnh báo do ứng dụng chưa được ký số. Nếu tải từ nguồn phát hành chính thức và đã xác minh tệp, chọn More info → Run anyway để tiếp tục. Đường vào có chút trở ngại, nhưng chớ vì thế mà quên kiểm tra trước khi bước qua.
+
+- **Thư mục bin**: Đừng tách riêng file .exe rồi mang đi nơi khác. Các công cụ cần thiết đều nằm trong thư mục này. Thiếu chúng, ứng dụng cũng đành bó tay, có muốn làm cũng chẳng có đồ nghề.
+
+- **Lỗi tải media**: Nếu website thay đổi khiến quá trình tải gặp lỗi, hãy thử cập nhật yt-dlp tại Cài đặt → Chuyên sâu trước. Công cụ cũ gặp đường mới, đôi khi lạc lối cũng là chuyện thường.
+
+- **Bản quyền**: Công cụ chỉ hỗ trợ thao tác với nội dung, không quyết định nội dung ấy có được phép sử dụng hay không. Tải xuống và sử dụng thế nào, người dùng tự chịu trách nhiệm..
 
 ### 🤝 Công cụ sử dụng
 
-MediaToolApp chỉ là lớp giao diện gom các công cụ mã nguồn mở sau, toàn bộ công sức xử lý thuộc về họ:
+MediaTool không tự làm tất cả. Phía sau giao diện này là những dự án mã nguồn mở đã đảm nhiệm phần việc của chúng từ trước
 
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) — tải media
 - [FFmpeg](https://ffmpeg.org) — chuyển đổi, nén
 - [ExifTool](https://exiftool.org) — đọc/ghi metadata
+
+<sub>*Có người dựng công cụ, có người kết nối chúng lại, mỗi bên một việc. Xin gửi lời cảm ơn đến các tác giả và cộng đồng đã tạo nên những dự án ấy.*</sub>
 
 ---
 
