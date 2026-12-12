@@ -15,7 +15,7 @@
 ---
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/97f4d653-cfc7-4c91-a27f-e1467ced3eb7" width="720" alt="MediaToolApp">
+  <img src="https://github.com/user-attachments/assets/97f4d653-cfc7-4c91-a27f-e1467ced3eb7" width="720" alt="MediaTool">
 </div>
 
 ---
@@ -43,7 +43,7 @@ Không cầu kỳ thêm thắt, không cố ôm đồm những thứ ngoài kh�
 
 ### 🧰 Công cụ & những điều còn tiếp diễn
 
-Mỗi công cụ có một sở trường, mỗi việc có một cách giải quyết. Hiện tại, MediaToolApp đang sử dụng:
+Mỗi công cụ có một sở trường, mỗi việc có một cách giải quyết. Hiện tại, MediaTool đang sử dụng:
 
 - **Download Media** (yt-dlp): Một link cũng tải, trăm link cũng cân. Muốn dừng thì dừng, muốn tiếp thì tiếp, đã hủy thì dọn sạch, không lưu luyến tàn dư. Chủ nhân muốn đi hay ở, công cụ đều không ý kiến. =))))
 - **Edit Media** (FFmpeg): Việc nhiều thì làm nhiều, việc ít thì làm ít, không nhất thiết phải tự hành mình từng file một.
