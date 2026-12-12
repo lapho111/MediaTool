@@ -1,3 +1,5 @@
+**Tiếng Việt** | [English](README_EN.md) | [简体中文](README_ZH.md)
+
 <div align="center">
 
 # ☯️ MediaTool
@@ -6,7 +8,7 @@
 
 <br>
 
-[![Download Latest](https://img.shields.io/github/v/release/lapho111/MediaToolApp?label=Download&style=for-the-badge&color=2ea44f&logo=github&logoColor=white)](https://github.com/lapho111/MediaToolApp/releases/latest/download/MediaTool.rar)
+[![Download Latest](https://img.shields.io/github/v/release/lapho111/MediaToolApp?label=Download&style=for-the-badge&color=2ea44f&logo=github&logoColor=white)](https://github.com/lapho111/MediaToolApp/releases/latest)
 &nbsp;
 ![Platform](https://img.shields.io/badge/Windows-10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
@@ -61,12 +63,9 @@ Mỗi thứ thêm vào đều có việc để làm, không nhất thiết đôn
 
 ### 🧭 Bắt đầu sử dụng
 
-1. Bấm vào nút tải phiên bản mới nhất bên dưới:
-
-   [![Download Latest](https://img.shields.io/github/v/release/lapho111/MediaToolApp?label=Download&style=for-the-badge&color=2ea44f&logo=github&logoColor=white)](https://github.com/lapho111/MediaToolApp/releases/latest)
-
+1. Tải bản phát hành mới nhất tại [trang Releases](https://github.com/lapho111/MediaToolApp/releases/latest).
 2. Giải nén, giữ file `.exe` và thư mục `bin` (gồm cả `exiftool_files`) trong cùng một thư mục.
-3. Khởi chạy ứng dụng, vậy là xong..
+3. Khởi chạy ứng dụng, vậy là xong.
 
 ---
 
@@ -78,7 +77,7 @@ Mỗi thứ thêm vào đều có việc để làm, không nhất thiết đôn
 
 - **Lỗi tải media**: Nếu website thay đổi khiến quá trình tải gặp lỗi, hãy thử cập nhật yt-dlp tại Cài đặt → Chuyên sâu trước. Công cụ cũ gặp đường mới, đôi khi lạc lối cũng là chuyện thường.
 
-- **Bản quyền**: Công cụ chỉ hỗ trợ thao tác với nội dung, không quyết định nội dung ấy có được phép sử dụng hay không. Tải xuống và sử dụng thế nào, người dùng tự chịu trách nhiệm..
+- **Bản quyền**: Công cụ chỉ hỗ trợ thao tác với nội dung, không quyết định nội dung ấy có được phép sử dụng hay không. Tải xuống và sử dụng thế nào, người dùng tự chịu trách nhiệm.
 
 ### 🤝 Công cụ sử dụng
 
