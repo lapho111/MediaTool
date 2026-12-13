@@ -45,7 +45,11 @@ Không cầu kỳ thêm thắt, không cố ôm đồm những thứ ngoài kh�
 
 ### 🧰 Công cụ & những điều còn tiếp diễn
 
-Mỗi công cụ có một sở trường, mỗi việc có một cách giải quyết. Hiện tại, MediaTool đang sử dụng:
+Mỗi công cụ có một sở trường, mỗi việc có một cách giải quyết. 
+
+Phần giao diện được dựng bằng **Python** và **PySide6**, đóng gói gọn thành bản chạy độc lập trên Windows để mở lên là dùng ngay, không cần cài đặt môi trường rườm rà.
+
+Hiện tại, MediaTool đang sử dụng:
 
 - **Download Media** (yt-dlp): Một link cũng tải, trăm link cũng cân. Muốn dừng thì dừng, muốn tiếp thì tiếp, đã hủy thì dọn sạch, không lưu luyến tàn dư. Chủ nhân muốn đi hay ở, công cụ đều không ý kiến. =))))
 - **Edit Media** (FFmpeg): Việc nhiều thì làm nhiều, việc ít thì làm ít, không nhất thiết phải tự hành mình từng file một.
@@ -66,6 +70,17 @@ Mỗi thứ thêm vào đều có việc để làm, không nhất thiết đôn
 1. Tải bản phát hành mới nhất tại [trang Releases](https://github.com/lapho111/MediaToolApp/releases/latest).
 2. Giải nén, giữ file `.exe` và thư mục `bin` (gồm cả `exiftool_files`) trong cùng một thư mục.
 3. Khởi chạy ứng dụng, vậy là xong.
+
+---
+
+### 🪄 Thao tác nhanh
+
+Mở lên là thấy ngay ba góc làm việc, ai quen việc nào thì ghé góc nấy:
+
+- **Download Media** — Dán link vào, chọn định dạng rồi bấm tải. Một link hay cả danh sách dài đều tự xếp hàng chạy lần lượt. Gặp trang khó tính đòi đăng nhập thì nhét thêm tệp `cookies.txt` cho êm chuyện. Đang tải mà đổi ý muốn dừng, chạy tiếp hay hủy dọn sạch rác đều bấm một cái là xong, không lằng nhằng.
+- **Edit Media** — Thả tệp vào để đổi đuôi, tách tiếng hay nén cho nhẹ bớt. Làm lẻ một tệp thì chỉnh riêng, làm cả mớ thì gộp chung một kiểu rồi cho chạy một lượt, đỡ phải ngồi canh.
+- **ExifTool** — Thả tệp vào là bao nhiêu thông tin ẩn giấu bên trong tự động hiện nguyên hình. Muốn sửa hay xóa sạch dấu vết trước khi gửi đi đâu cũng chỉ mất vài giây.
+- **Nhật Ký** — Tệp vừa tải hoặc vừa xuất xong không cần phải lọ mọ mở thư mục tìm lại, đẩy thẳng sang góc khác làm tiếp cho liền mạch. Đến ngày công cụ lõi cũ kỹ lỗi thời thì ghé **Cài đặt → Chuyên sâu**, bấm cập nhật một cái là lại mới tinh.
 
 ---
 
