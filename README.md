@@ -8,7 +8,7 @@
 
 <br>
 
-[![Download Latest](https://img.shields.io/github/v/release/lapho111/MediaToolApp?label=Download&style=for-the-badge&color=2ea44f&logo=github&logoColor=white)](https://github.com/lapho111/MediaToolApp/releases/latest)
+[![Download Latest](https://img.shields.io/github/v/release/lapho111/MediaTool?label=Download&style=for-the-badge&color=2ea44f&logo=github&logoColor=white)](https://github.com/lapho111/MediaTool/releases/latest)
 &nbsp;
 ![Platform](https://img.shields.io/badge/Windows-10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
@@ -67,7 +67,7 @@ Mỗi thứ thêm vào đều có việc để làm, không nhất thiết đôn
 
 ### 🧭 Bắt đầu sử dụng
 
-1. Tải bản phát hành mới nhất tại [trang Releases](https://github.com/lapho111/MediaToolApp/releases/latest).
+1. Tải bản phát hành mới nhất tại [trang Releases](https://github.com/lapho111/MediaTool/releases/latest).
 2. Giải nén, giữ file `.exe` và thư mục `bin` (gồm cả `exiftool_files`) trong cùng một thư mục.
 3. Khởi chạy ứng dụng, vậy là xong.
 
@@ -123,6 +123,6 @@ MediaTool không tự làm tất cả. Phía sau giao diện này là những d�
 
 <br>
 
-*Made with simplicity. Edited by Lạp Hộ.*
+*Made with simplicity. Built by Lạp Hộ.*
 
 </div>
