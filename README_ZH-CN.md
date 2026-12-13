@@ -8,7 +8,7 @@
 
 <br>
 
-[![Download Latest](https://img.shields.io/github/v/release/lapho111/MediaToolApp?label=Download&style=for-the-badge&color=2ea44f&logo=github&logoColor=white)](https://github.com/lapho111/MediaToolApp/releases/latest)
+[![Download Latest](https://img.shields.io/github/v/release/lapho111/MediaTool?label=Download&style=for-the-badge&color=2ea44f&logo=github&logoColor=white)](https://github.com/lapho111/MediaTool/releases/latest)
 &nbsp;
 ![Platform](https://img.shields.io/badge/Windows-10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
@@ -67,7 +67,7 @@
 
 ### 🧭 开始使用
 
-1. 前往 [Releases 页面](https://github.com/lapho111/MediaToolApp/releases/latest) 下载最新版本。
+1. 前往 [Releases 页面](https://github.com/lapho111/MediaTool/releases/latest) 下载最新版本。
 2. 解压压缩包，将 `.exe` 文件与 `bin` 文件夹（包含 `exiftool_files`）保持在同一目录下。
 3. 双击运行程序，大功告成。
 
