@@ -4,7 +4,7 @@
 
 # ☯️ MediaTool
 
-**Smooth Workflow — Zero Clutter**
+**Smooth Workflow - Zero Clutter**
 
 <br>
 
@@ -22,80 +22,98 @@
 
 ---
 
-### 🍃 Fewer detours, more time for actual work.
+### 🍃 Less clutter, more time for what actually matters.
 
-Every tool has its place, and every task has its way. Yet sometimes, completing a simple job takes far more steps than it should.
+Every object has its place; every task has its way. Yet sometimes, just to get one small thing done, we end up taking the longest route possible.
 
-One app to download a video, another to convert formats, and a terminal window whenever you just want to inspect a few metadata fields. None of it is difficult—the path is just scattered.
+Open one app to download a video, switch to another to convert the format, then fire up a terminal and type out a handful of commands just to check a few lines of metadata. The tasks themselves aren't hard—the paths are just scattered.
 
-With that in mind, MediaTool was built.
+With that in mind, MediaTool was born.
 
-One place to bring everyday media utilities under a single roof. Downloading, media processing, viewing and editing metadata—each task has its own dedicated engine, without forcing you to bounce between separate apps.
+One roof for the tools you reach for every day. Downloading, media processing, inspecting and editing metadata—each job still has its own dedicated engine, without making you hop back and forth between different programs.
 
-No unnecessary bells and whistles, no overreaching beyond what is needed. Keep what matters, drop what gets in the way. A cleaner interface, lighter workflow—that is enough.
+No flashy bloat, no trying to do everything under the sun. Keep what's needed, drop what's extra. Keep the interface clean, keep the workflow light—that's enough.
 
-- **Clean** — Multiple tools, one interface. Capable without the chaos.
-- **Minimal** — No ads, no cluttered settings.
-- **Practical** — No need to memorize syntax or type commands by hand.
-- **Portable** — Extract and run; no installation ritual required.
+- **Clean** — Multiple tools, one interface. Plenty going on, zero chaos.
+- **Minimalist** — No ads, no tedious setup.
+- **Practical** — No need to memorize syntax or type commands yourself.
+- **Portable** — Extract and run. No installation rituals required.
 
-> *It does not try to be everything. It only aims to do well what it was built to do.*
+> *Not trying to be everything. Just doing well what it was built to do.*
 
 ---
 
-### 🧰 Tools & What’s Next
+### 🧰 Tools & What Lies Ahead
 
-Each tool has its strength, and each task has its solution. MediaTool currently builds on:
+Every tool has its own craft; every problem has its own fix.
 
-- **Download Media** (`yt-dlp`): Handles one link or a hundred. Pause when you want, resume when ready, or cancel and wipe leftover temporary files cleanly without a trace.
-- **Edit Media** (`FFmpeg`): Process a batch or a single file—no need to torture yourself going one by one.
-- **Metadata** (`ExifTool`): Let ExifTool dig up what lies beneath the file shell. Just because the naked eye cannot see it does not mean it is not there.
+The interface is built with **Python** and **PySide6**, packaged into a standalone Windows build so you can launch and use it right away—no messy environment setup required.
 
-The road ahead is long, and the toolkit does not stop here. Future releases plan to expand with additional utilities, such as:
+Currently, MediaTool relies on:
+
+- **Download Media** (yt-dlp): One link or a hundred—it handles them all. Pause when you want, resume when you're ready, cancel and it cleans up every trace behind it. Whether you stay or walk away, the tool never complains. =))))
+- **Edit Media** (FFmpeg): Heavy batches or quick single tweaks, no need to torture yourself doing files one by one.
+- **ExifTool:** Whatever hides beneath a file's shell, let ExifTool quietly dig it up. Some things aren't visible to the naked eye, which doesn't mean they aren't there. :))))
+
+The road ahead is long, and the toolkit doesn't stop here. Future releases are planned to bring in more utilities, such as:
 
 `gallery-dl` · `aria2c` · `N_m3u8DL-RE` · `libvips` · `MP4Box` · `SoX` · `MediaInfo` ...
 
-Everything added has a job to do—more does not always mean better. Keep what proves useful, and leave the rest for later.
+Each addition has a clear job to do—having a crowd isn't the point. Keep what proves useful, and leave what isn't needed for another day.
 
-*The road is open, and the journey continues. Keep walking, and you will get there.*
+*The road stays open, the work goes on. Keep walking, and you'll get there.*
 
 ---
 
 ### 🧭 Getting Started
 
 1. Download the latest release from the [Releases page](https://github.com/lapho111/MediaToolApp/releases/latest).
-2. Extract the archive and keep the `.exe` together with the `bin` folder (including `exiftool_files`) in the same directory.
-3. Launch the application—that is all.
+2. Extract the archive, keeping the `.exe` file and the `bin` folder (including `exiftool_files`) in the same directory.
+3. Launch the app—and you're good to go.
 
 ---
 
-### ⚠️ Notes
+### 🪄 Quick Actions
 
-- **Windows SmartScreen**: On first launch, Windows may show a warning because the app is not code-signed. If downloaded from the official release and verified, select **More info → Run anyway** to continue. The gate has a small hurdle, but never skip verifying before stepping through.
-- **`bin` folder**: Do not move the `.exe` out on its own. All required backend binaries live inside `bin`; without them, the app has no tools to work with.
-- **Download errors**: If a site updates and downloads fail, try updating `yt-dlp` under **Settings → Advanced** first. Old tools meeting new paths occasionally lose their way.
-- **Copyright**: This tool only assists with media operations; it does not determine whether content is permitted for use. Users bear full responsibility for how they download and use media.
+Open it up and you'll find your workspaces ready—step into whichever fits the job:
+
+- **Download Media** — Paste your links, pick a format, and hit download. Single links or long queues line up and run in order automatically. Dealing with picky sites that require a login? Drop in a `cookies.txt` file and call it a day. Change your mind mid-download? Pausing, resuming, or canceling with full temp cleanup takes a single click—zero fuss.
+- **Edit Media** — Drop files in to convert formats, extract audio, or trim down file sizes. Tweak a single file on its own, or apply one preset across an entire batch and let it run in one go without babysitting it.
+- **ExifTool** — Drop a file in and every hidden tag inside reveals itself. Editing or wiping metadata clean before sharing takes only seconds.
+- **Logs** — Freshly downloaded or exported files don't require digging through folders—push them straight to another workspace to keep the flow unbroken. Whenever the core engines grow outdated, head to **Settings → Advanced** and update them in one click.
+
+---
+
+### ⚠️ A Few Things to Note
+
+- **Windows SmartScreen**: On first launch, Windows may show a warning because the app isn't code-signed. Once you've downloaded from the official release page and verified the file, click **More info → Run anyway** to proceed. There's a small bump at the gate, though that's never a reason to skip checking before stepping through.
+
+- **The `bin` folder**: Don't separate the `.exe` from this folder or move it elsewhere. All essential engines live inside `bin`. Without them, the app has no tools to work with.
+
+- **Download errors**: If a website changes its layout and downloads start failing, try updating `yt-dlp` under **Settings → Advanced** first. Old tools meeting new roads occasionally lose their way.
+
+- **Copyright**: This tool only helps you process media—it does not decide whether you have the right to use it. How you download and use content remains your own responsibility.
 
 ### 🤝 Powered By
 
-MediaTool does not build everything from scratch. Behind this interface are open-source projects that already do the heavy lifting:
+MediaTool doesn't do everything on its own. Behind this interface sit the open-source projects that have been doing the heavy lifting all along:
 
-- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — media downloads
-- [FFmpeg](https://ffmpeg.org) — conversion and compression
-- [ExifTool](https://exiftool.org) — reading and writing metadata
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — media downloading
+- [FFmpeg](https://ffmpeg.org) — conversion & compression
+- [ExifTool](https://exiftool.org) — reading & writing metadata
 
-<sub>*Some build the tools, others connect them—each plays its part. Thank you to the authors and communities behind these projects.*</sub>
+<sub>*Some forge the tools, others connect them together—each plays its part. Sincere thanks to the authors and communities behind these projects.*</sub>
 
 ---
 
 <div align="center">
 
-*All methods return to one source;*<br>
-*Follow the effortless flow, and all things align.*
+*All methods return to a single root;*<br>
+*Flow with effortless action, and all things align.*
 
 ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
 
-<sub>If you find this project useful, feel free to leave a ⭐ Star. A single star will not shift the heavens, but it gives the author a little extra joy to keep going.</sub>
+<sub>If you find this project helpful, feel free to leave a ⭐ Star. A single star won't reshape the cosmos, yet it gives the author a little extra joy to keep building.</sub>
 
 <br>
 
