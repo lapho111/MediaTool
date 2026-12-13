@@ -8,7 +8,7 @@
 
 <br>
 
-[![Download Latest](https://img.shields.io/github/v/release/lapho111/MediaToolApp?label=Download&style=for-the-badge&color=2ea44f&logo=github&logoColor=white)](https://github.com/lapho111/MediaToolApp/releases/latest)
+[![Download Latest](https://img.shields.io/github/v/release/lapho111/MediaTool?label=Download&style=for-the-badge&color=2ea44f&logo=github&logoColor=white)](https://github.com/lapho111/MediaTool/releases/latest)
 &nbsp;
 ![Platform](https://img.shields.io/badge/Windows-10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
@@ -67,7 +67,7 @@ Each addition has a clear job to do—having a crowd isn't the point. Keep what 
 
 ### 🧭 Getting Started
 
-1. Download the latest release from the [Releases page](https://github.com/lapho111/MediaToolApp/releases/latest).
+1. Download the latest release from the [Releases page](https://github.com/lapho111/MediaTool/releases/latest).
 2. Extract the archive, keeping the `.exe` file and the `bin` folder (including `exiftool_files`) in the same directory.
 3. Launch the app—and you're good to go.
 
